@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div id="start-screen">
+
+  <div class="start-card">
+
+    <div class="logo">🧠</div>
+
+    <h1>Quiz App</h1>
+
+    <p>Test your knowledge with this app!</p>
+
+    <button id="start-btn">Play Now</button>
+
+  </div>
+
+</div>
+
+<!-- QUIZ SCREEN -->
+<div id="quiz-screen" class="hide">
+
+  <div class="quiz-box">
+
+    <!-- TIMER (TOP RIGHT INSIDE BOX) -->
+    <div class="timer-top">
+      ⏱ <span id="timer">60</span>s
+    </div>
+
+    <!-- QUESTION -->
+    <h2 id="question">Question</h2>
+
+    <!-- OPTIONS -->
+    <div id="answer-buttons"></div>
+
+    <!-- NEXT BUTTON -->
+    <button id="next-btn">Next</button>
+
+    <!-- SCORE -->
+    <div id="score-box" class="hide"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

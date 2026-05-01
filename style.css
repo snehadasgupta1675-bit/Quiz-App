@@ -1,0 +1,226 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #1e90ff;
+}
+
+/* START SCREEN */
+#start-screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.start-card {
+  background: purple;
+  color: white;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.logo {
+  font-size: 50px;
+}
+
+#start-btn {
+  background: gold;
+  border: none;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+/* QUIZ SCREEN */
+#quiz-screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* QUIZ BOX */
+.quiz-box {
+  background: white;
+  width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+  animation: fade 0.4s ease;
+}
+
+/* TIMER TOP RIGHT */
+.timer-top {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-weight: bold;
+  color: red;
+}
+
+/* QUESTION */
+h2 {
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* OPTIONS */
+.btn {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  background: #eee;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.correct {
+  background-color: #15c35e;
+  color: white;
+}
+
+.wrong {
+  background-color: #de3724;
+  color: white;
+}
+
+/* NEXT */
+#next-btn {
+  display: none;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+/* SCORE */
+#score-box {
+  margin-top: 15px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.hide {
+  display: none;
+}
+
+/* ANIMATION */
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.share-box button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  margin: 6px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: 0.2s;
+}
+
+.share-box button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* WhatsApp */
+.share-box button:nth-child(1) {
+  background: #25D366;
+}
+
+/* Twitter (X) */
+.share-box button:nth-child(2) {
+  background: #000000;
+}
+
+/* LinkedIn */
+.share-box button:nth-child(3) {
+  background: #0077b5;
+}
+
+/* Copy Score */
+.share-box button:nth-child(4) {
+  background: #6c757d;
+}
+
+/* Copy Link */
+.share-box button:nth-child(5) {
+  background: #ff9800;
+}
+
+.share-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.share-box button {
+  flex: 1 1 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: 0.2s;
+}
+
+.share-box button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* Colors */
+.share-box button:nth-child(1) { background: #25D366; }
+.share-box button:nth-child(2) { background: #000000; }
+.share-box button:nth-child(3) { background: #0077b5; }
+.share-box button:nth-child(4) { background: #6c757d; }
+.share-box button:nth-child(5) { background: #ff9800; }
+
+.certificate {
+  margin: 15px auto;
+  padding: 25px;
+  width: 90%;
+  max-width: 350px;
+  background: linear-gradient(135deg, #c99393, #7a291e68 );
+  border: 3px solid gold;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.certificate h2 {
+  color: rgb(218, 32, 32);
+  margin-bottom: 10px;
+}
+
+.certificate h3 {
+  color: #333;
+  margin: 10px 0;
+}
+
+.certificate p {
+  color: #444;
+  margin: 5px 0;
+}
